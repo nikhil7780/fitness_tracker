@@ -1,0 +1,32 @@
+{
+  "name": "FitSTEM Fitness Dashboard",
+  "short_name": "FitSTEM",
+  "description": "Personal August fat loss tracker for weight, steps, workouts, nutrition, and mess menu planning.",
+  "start_url": "Nikhil_Fitness_August_Report.html#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070a10",
+  "theme_color": "#070a10",
+  "categories": ["health", "fitness", "lifestyle"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

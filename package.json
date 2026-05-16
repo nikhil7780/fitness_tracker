@@ -1,0 +1,13 @@
+{
+  "name": "fitstem-fitness-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first fitness tracker PWA with a Node backend for Supabase log storage.",
+  "main": "run_tracker_server.js",
+  "scripts": {
+    "start": "node run_tracker_server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

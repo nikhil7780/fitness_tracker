@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: fitstem-fitness-dashboard
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SUPABASE_URL
+        value: https://keqybfnrdgeinlhntzid.supabase.co
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: FITNESS_USER_ID
+        value: nikhil
+      - key: HOST
+        value: 0.0.0.0
